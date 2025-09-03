@@ -1,0 +1,7 @@
+[
+  { "name": "Jane Cooper", "desc": "Expert in Cloud Computing", "img": "/src/assets/teacher1.jpg" },
+  { "name": "Adam", "desc": "Full Stack Developer", "img": "/src/assets/teacher2.jpg" },
+  { "name": "Tomara", "desc": "UI/UX Designer", "img": "/src/assets/teacher3.jpg" },
+  { "name": "Jane Cooper", "desc": "Cloud Specialist", "img": "/src/assets/teacher1.jpg" },
+  { "name": "Jane Cooper", "desc": "Cloud Specialist", "img": "/src/assets/teacher1.jpg" }
+]

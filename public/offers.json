@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "discount": "50%",
+    "title": "Learn AWS Certification",
+    "desc": "AWS Certified solutions Architect with 3 months program.",
+    "img": "/src/assets/offer1.jpg"
+  },
+  {
+    "id": 2,
+    "discount": "10%",
+    "title": "Python Programming Basics",
+    "desc": "A beginner-friendly Python course with hands-on projects.",
+    "img": "/src/assets/offer2.jpg"
+  },
+  {
+    "id": 3,
+    "discount": "50%",
+    "title": "UI/UX Design Masterclass",
+    "desc": "Learn modern design with Figma, Adobe XD, and Canva.",
+    "img": "/src/assets/offer3.jpg"
+  }
+]
